@@ -1,0 +1,245 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" class=" dk_fouc">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-15">
+    <title>eticket - Compra de boletos para eventos en México</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" crossorigin="anonymous">
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700,800&amp;subset=latin,latin-ext" rel="stylesheet" type="text/css">
+    <link href="https://www.eticket.mx/styles/v-637898111502595074/icon-eticket.css" type="text/css" rel="stylesheet">
+    <link href="https://www.eticket.mx/styles/v-638975349466252466/styles_v3.css" type="text/css" rel="stylesheet">
+    <link href="https://www.eticket.mx/styles/v-637898111519812501/styles_v3_fondo.css" type="text/css" rel="stylesheet">
+    <link href="https://www.eticket.mx/styles/v-637898111497751016/dropkick_wp_custom.css" rel="stylesheet" type="text/css"> 
+    <style>
+        /* Ajustes para asegurar que los menús desplegables de eticket funcionen en GitHub Pages */
+        .wrapper-dropdown-5 { position: relative; }
+        .wrapper-dropdown-5:hover .dropdown_micuenta { display: block; opacity: 1; pointer-events: auto; }
+        .dropdown_micuenta { display: none; position: absolute; right: 0; top: 100%; background: #fff; list-style: none; padding: 10px 0; margin: 0; box-shadow: 0 4px 8px rgba(0,0,0,0.1); border-radius: 4px; width: 220px; z-index: 9999; text-align: left;}
+        .dropdown_micuenta li a { display: block; padding: 8px 20px; color: #333; text-decoration: none; }
+        .dropdown_micuenta li a:hover { background: #f5f5f5; color: #0056b3; }
+    </style>
+</head>
+
+<body lang="es-mx" style="margin:0px" class="loaded">
+    <form method="post" action="#" id="frmGlobal" onsubmit="return false;">
+        <div style="width:100%; text-align:center">
+            
+            <div id="copete" style="width:100%; text-align:center" class="azulfondo">
+                <div id="Copete_container" class="ancholimitado" style="text-align:center">
+                    <div class="tb" style="width:100%;">
+                        <div class="row">
+                            <div id="logotipo" style="vertical-align:middle;">
+                                <div style="position: relative; min-height: 120px; overflow: hidden;">
+                                    <a href="#"><img src="https://www.eticket.mx/images/webpage/copete/logoplecabigmosaico_mx.png" alt="Venta de boletos en eticket" class="logotipo_principal" border="0"></a>
+                                </div>
+                            </div>
+                            <div id="buscador" style="vertical-align:middle;">
+                                <div style="min-width: 320px; margin:0px auto" class="font14">
+                                    <input id="tBuscar" name="buscar" type="text" placeholder="Buscar artistas y/o eventos" class="campoparabusqueda" style="width:230px; vertical-align:middle; background-color: white" title="Buscar eventos diponibles en eticket">
+                                    <input id="bBuscar" type="button" value="Buscar" class="goButton font14" style="cursor:pointer"> 
+                                </div>
+                            </div>
+                            <div id="micuenta_iniciasesion" style="vertical-align:middle; min-width:220px;">
+                                <div id="menu_micuenta" class="wrapper-dropdown-5 font14" tabindex="1" style="text-align:center; z-index:30; cursor: pointer;">
+                                    <span id="nombreUsuario">Iniciando...</span>&nbsp;<i class="icon-user"></i>
+                                    <ul class="dropdown_micuenta">
+                                        <li><a href="#"><i class="icon-eventos" style="margin-right: 10px;"></i>Mis Eventos</a></li>
+                                        <li><a href="#"><i class="icon-informacion" style="margin-right: 10px;"></i>Mi Información</a></li>
+                                        <li><a href="#"><i class="icon-tarjetas" style="margin-right: 10px;"></i>Mis Tarjetas de Crédito</a></li>
+                                        <li><a href="#"><i class="icon-historial" style="margin-right: 10px;"></i>Mi Historial</a></li>
+                                        <li><a href="#"><i class="icon-subscripcion" style="margin-right: 10px;"></i>Mi suscripción</a></li>
+                                        <li><a href="#"><i class="icon-registros" style="margin-right: 10px;"></i>Mis Registros</a></li>
+                                        <li><a href="#"><i class="icon-pad" style="margin-right: 10px;"></i>Captura Folio</a></li>
+                                        <li><a href="#" id="btnCambiarUsuario"><i class="icon-sesion" style="margin-right: 10px;"></i>Cambiar de Usuario</a></li>
+                                    </ul>
+                                </div> 
+                            </div>
+                        </div>
+                    </div> 
+                </div>
+            </div> 
+
+            <div id="MenuCompleto">
+                <div id="MenuPrincipal" style="width:100%; text-align:center; position:relative; z-index:20" class="azulmarinofondo"> 
+                    <div class="ancholimitado font14" style="text-align:center">
+                        <div class="tb" style="width:100%;">
+                            <div class="row">
+                                <div id="MenuCategoriasHorizontal" class="Col_MenuPrincipalIzq" style="text-align:left; vertical-align: top;">
+                                    <div class="tb" style="width:100%; max-width:820px">
+                                        <div class="row">
+                                            <div class="CatButton col"><a href="#" class="URLMENU" style="display:block">Conciertos</a></div>
+                                            <div class="CatButton col"><a href="#" class="URLMENU" style="display:block">Deportes</a></div>
+                                            <div class="CatButton col"><a href="#" class="URLMENU" style="display:block">Teatro</a></div>
+                                            <div class="CatButton col"><a href="#" class="URLMENU" style="display:block">Culturales</a></div>
+                                            <div class="CatButton col"><a href="#" class="URLMENU" style="display:block">Comedia</a></div>
+                                            <div class="CatButton col"><a href="#" class="URLMENU" style="display:block">Familiares</a></div>
+                                            <div class="CatButton col"><a href="#" class="URLMENU" style="display:block">Congresos</a></div>
+                                            <div class="CatButton col"><a href="#" class="URLMENU" style="display:block">Festivales</a></div>
+                                        </div>
+                                    </div> 
+                                </div>
+                            </div>
+                        </div> 
+                    </div>
+                </div> 
+            </div>
+
+            <div id="contenedor_editable" class="anchocontenedorprincipal" style="margin-top: 20px;">
+                <div class="tb" style="width:100%; text-align:center">
+                    <div class="row">
+                        <div class="col coreccion_ancho_100" style="vertical-align:top;">
+                            
+                            <div class="azulfondo font16 blanco boldear" style="vertical-align: middle; margin-bottom: 15px; text-align: left; padding: 10px;">
+                                <i class="icon-eventos" style="margin-right: 10px;"></i>MIS EVENTOS
+                            </div>
+
+                            <div style="background-color:#ffffff; padding:20px; border:1px solid #ddd; border-radius: 8px; margin-bottom: 30px; text-align: left;">
+                                <div class="row align-items-center">
+                                    <div class="col-md-3 text-center">
+                                        <img src="https://cdn.eticket.mx/imagenes/artistas/260608110457944_performer_img2_cat2Alvaro.jpg" alt="Álvaro Díaz" style="width: 100%; max-width: 180px; border-radius: 5px; border: 1px solid #ccc;">
+                                    </div>
+                                    <div class="col-md-9">
+                                        <h3 class="grisoscuro boldear800" style="font-size: 22px; margin-bottom: 5px;">ÁLVARO DÍAZ</h3>
+                                        <p class="grisoscuro font14" style="margin-bottom: 15px;"><i class="icon-informacion" style="color: #0056b3;"></i> <strong>Sede:</strong> Puebla</p>
+                                        
+                                        <div style="background-color: #f8f9fa; padding: 15px; border-left: 5px solid #0056b3; border-radius: 4px; margin-bottom: 15px;">
+                                            <p class="font16 grisoscuro" style="margin: 0 0 5px 0;"><strong>Cantidad:</strong> 2 Boletos</p>
+                                            <p class="font16 grisoscuro" style="margin: 0 0 5px 0;"><strong>Sección:</strong> VIP</p>
+                                            <p class="font16 grisoscuro" style="margin: 0;"><strong>Ubicación:</strong> Fila I, Asiento 8 y Asiento 9</p>
+                                        </div>
+
+                                        <div style="background-color: #e2f0d9; color: #385723; padding: 10px 15px; border-radius: 4px; font-weight: bold; display: inline-block;" class="font14">
+                                            <i class="icon-user"></i> Boletos enviados por Jade Quiroz
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="text-end" style="margin-top: 15px;">
+                                    <a href="#" class="goButton font14" style="padding: 8px 20px; text-decoration: none; display: inline-block;">Ver Boleto Digital</a>
+                                </div>
+                            </div>
+
+                            <div class="azulfondo font14 blanco boldear" style="vertical-align: middle; margin-top: 10px">
+                                <div style="padding: 5px 0px">
+                                    EVENTOS SUGERIDOS EN TU CIUDAD
+                                </div>
+                            </div>
+                            
+                            <div style="margin:0px 0px 10px 0px">
+                                <div style="background-color:#ffffff; padding:1px 10px ; border:none" align="center">
+                                    
+                                    <div class="font14 borde_sencillo listado_artistas" style="position:relative; display:inline-block" align="center">
+                                        <a href="#"> 
+                                            <div style="overflow: hidden;">
+                                                <img class="imagen_artista_small lazyloaded" border="0" alt="ÁLVARO DÍAZ" src="https://cdn.eticket.mx/imagenes/artistas/260608110457944_performer_img2_cat2Alvaro.jpg"> 
+                                            </div>
+                                            <div class="font14 boldear800 container-clamp" style="height:57px;"> 
+                                                <div class="line-clamp-3 grisoscuro" style="margin:0px 5px">ÁLVARO DÍAZ</div> 
+                                            </div>
+                                            <div class="font12 borde_sencillo_top" style="vertical-align:middle "> 
+                                                <div class="line-clamp-1 grisoscuro" style="margin:5px 5px">MULTIPLES CIUDADES</div> 
+                                            </div>
+                                        </a>
+                                        <div style="margin:0px auto; position:relative">
+                                            <a class="URLBLANCA goButton_bloque" href="#">Ver Eventos</a> 
+                                        </div>
+                                    </div>
+
+                                    <div class="font14 borde_sencillo listado_artistas" style="position:relative; display:inline-block" align="center">
+                                        <a href="#"> 
+                                            <div style="overflow: hidden;">
+                                                <img class="imagen_artista_small lazyloaded" border="0" alt="ALBERTO BARROS" src="https://cdn.eticket.mx/imagenes/artistas/260508101451251_performer_img2_cat2Alberto.jpg"> 
+                                            </div>
+                                            <div class="font14 boldear800 container-clamp" style="height:57px;"> 
+                                                <div class="line-clamp-3 grisoscuro" style="margin:0px 5px">ALBERTO BARROS</div> 
+                                            </div>
+                                            <div class="font12 borde_sencillo_top" style="vertical-align:middle "> 
+                                                <div class="line-clamp-1 grisoscuro" style="margin:5px 5px">PUEBLA</div> 
+                                            </div>
+                                        </a>
+                                        <div style="margin:0px auto; position:relative">
+                                            <a class="URLBLANCA goButton_bloque" href="#">Ver Eventos</a> 
+                                        </div>
+                                    </div>
+
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="footer" class="azulmarinofondo blanco font12" style="width:100%; text-align:center; padding: 30px 0; margin-top: 40px;">
+                <div class="ancholimitado">
+                    <div class="row text-start" style="max-width: 1000px; margin: 0 auto;">
+                        <div class="col-md-3 col-sm-6 mb-3">
+                            <h5 class="boldear" style="color: #fff; font-size: 14px; margin-bottom: 15px;">COMPRA DE BOLETOS</h5>
+                            <p style="margin-bottom: 5px;"><a href="#" class="blanco" style="text-decoration:none;">Puntos de Venta</a></p>
+                            <p style="margin-bottom: 5px;"><a href="#" class="blanco" style="text-decoration:none;">Tipos de Entrega</a></p>
+                            <p style="margin-bottom: 5px;"><a href="#" class="blanco" style="text-decoration:none;">Formas de Pago</a></p>
+                        </div>
+                        <div class="col-md-3 col-sm-6 mb-3">
+                            <h5 class="boldear" style="color: #fff; font-size: 14px; margin-bottom: 15px;">ACERCA DE ETICKET</h5>
+                            <p style="margin-bottom: 5px;"><a href="#" class="blanco" style="text-decoration:none;">¿Quiénes Somos?</a></p>
+                            <p style="margin-bottom: 5px;"><a href="#" class="blanco" style="text-decoration:none;">Contacto</a></p>
+                            <p style="margin-bottom: 5px;"><a href="#" class="blanco" style="text-decoration:none;">Términos de Uso</a></p>
+                        </div>
+                        <div class="col-md-3 col-sm-6 mb-3">
+                            <h5 class="boldear" style="color: #fff; font-size: 14px; margin-bottom: 15px;">LEGAL</h5>
+                            <p style="margin-bottom: 5px;"><a href="#" class="blanco" style="text-decoration:none;">Aviso de Privacidad</a></p>
+                            <p style="margin-bottom: 5px;"><a href="#" class="blanco" style="text-decoration:none;">Política de Compra</a></p>
+                        </div>
+                        <div class="col-md-3 col-sm-6 mb-3">
+                            <h5 class="boldear" style="color: #fff; font-size: 14px; margin-bottom: 15px;">SÍGUENOS</h5>
+                            <p style="margin-bottom: 5px;">Facebook | Twitter | Instagram</p>
+                        </div>
+                    </div>
+                    <hr style="border-color: rgba(255,255,255,0.1); margin: 20px 0;">
+                    <p style="margin: 0; color: #aaa;">© eticket v-638975349466252466. Todos los derechos reservados.</p>
+                </div>
+            </div>
+
+        </div>
+    </form>
+
+    <script type="text/javascript">
+        document.addEventListener("DOMContentLoaded", function() {
+            // 1. Verificar si el nombre viene directo en el enlace (?user=Nombre)
+            const urlParams = new URLSearchParams(window.location.search);
+            let usuario = urlParams.get('user');
+
+            // 2. Si no viene en el enlace, buscar en la memoria del navegador
+            if (!usuario) {
+                usuario = localStorage.getItem('nombre_sesion');
+            }
+
+            // 3. Si es la primera vez en absoluto, preguntar el nombre
+            if (!usuario || usuario.trim() === "") {
+                usuario = prompt("Por favor, introduce el nombre del usuario para iniciar sesión:");
+                if (!usuario || usuario.trim() === "") {
+                    usuario = "Invitado";
+                }
+                localStorage.setItem('nombre_sesion', usuario);
+            } else {
+                localStorage.setItem('nombre_sesion', usuario);
+            }
+
+            // Colocar el nombre dinámico en el menú
+            document.getElementById('nombreUsuario').textContent = usuario;
+
+            // Opción del menú desplegable para cambiar de cuenta de manera fácil
+            document.getElementById('btnCambiarUsuario').addEventListener('click', function(e) {
+                e.preventDefault();
+                let nuevoUsuario = prompt("Introduce el nuevo nombre de usuario:");
+                if (nuevoUsuario && nuevoUsuario.trim() !== "") {
+                    localStorage.setItem('nombre_sesion', nuevoUsuario);
+                    document.getElementById('nombreUsuario').textContent = nuevoUsuario;
+                    if(window.location.search) {
+                        window.location.href = window.location.pathname;
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+</html>
